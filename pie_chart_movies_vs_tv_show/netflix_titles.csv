@@ -1,0 +1,21 @@
+show_id,type,title,director,release_year,rating,duration
+s1,Movie,The Great Adventure,John Smith,2020,PG,120 min
+s2,TV Show,Stranger World,David Lee,2019,TV-14,3 Seasons
+s3,Movie,The Last Journey,Michael Brown,2021,PG-13,110 min
+s4,Movie,City Lights,Sarah Wilson,2018,PG,95 min
+s5,TV Show,Dark Mystery,Robert King,2022,TV-MA,2 Seasons
+s6,Movie,Ocean Dreams,Emma Davis,2020,PG,105 min
+s7,TV Show,The Detective,James Miller,2021,TV-14,4 Seasons
+s8,Movie,Lost Island,Daniel Clark,2017,PG-13,115 min
+s9,Movie,Future World,Lisa Taylor,2023,PG,130 min
+s10,TV Show,Family Life,Mark Johnson,2019,TV-PG,5 Seasons
+s11,Movie,Mountain Story,Anna White,2018,PG,100 min
+s12,Movie,Hidden Truth,Chris Moore,2022,PG-13,125 min
+s13,TV Show,Space Journey,Tom Harris,2020,TV-14,3 Seasons
+s14,Movie,The Runner,Paul Martin,2021,PG-13,108 min
+s15,TV Show,Medical Heroes,Jessica Adams,2023,TV-14,2 Seasons
+s16,Movie,Winter Night,Kevin Scott,2019,PG,98 min
+s17,Movie,The Warrior,Steven Young,2022,PG-13,140 min
+s18,TV Show,Crime Files,Nancy Hall,2021,TV-MA,4 Seasons
+s19,Movie,Green Valley,Andrew King,2020,PG,102 min
+s20,TV Show,School Days,Mary Lewis,2018,TV-PG,3 Seasons
